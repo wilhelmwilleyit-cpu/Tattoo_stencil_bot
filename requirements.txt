@@ -1,0 +1,7 @@
+aiogram==3.13.1
+opencv-python-headless==4.10.0.84
+numpy==1.26.4
+Pillow==10.4.0
+vtracer==0.6.11
+reportlab==4.2.2
+python-dotenv==1.0.1
