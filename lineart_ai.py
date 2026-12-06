@@ -35,7 +35,7 @@ logger = logging.getLogger(__name__)
 # HF-токен — устанавливаем ДО импорта controlnet_aux,
 # чтобы huggingface_hub автоматически его подхватил.
 
-HF_TOKEN = os.getenv("HF_TOKEN", "*")
+# HF_TOKEN = os.getenv("HF_TOKEN", "*")
 if HF_TOKEN:
     os.environ["HF_TOKEN"] = HF_TOKEN
     os.environ["HUGGING_FACE_HUB_TOKEN"] = HF_TOKEN
